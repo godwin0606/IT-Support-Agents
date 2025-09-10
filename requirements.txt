@@ -1,0 +1,10 @@
+python-dotenv
+openai
+autogen
+langchain_pinecone
+pinecone
+langchain
+langchain_community
+torch
+sentence-transformers
+langchain_huggingface
